@@ -1,10 +1,10 @@
-# 21/02/19
+## 21/02/19
 
-## Gjort idag
+### Gjort idag
 Jag har skapat mappstrukturen och lagt till ett register system med databas och krypterat lösenord
 
-## Problem
+### Problem
 Databasen bråkade lite med att lägga till nya användare
 
-## Nästa gång
+### Nästa gång
 Lägga till inloggning och börja på profilsidor
