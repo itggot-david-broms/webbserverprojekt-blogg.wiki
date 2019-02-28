@@ -1,3 +1,14 @@
+## 28/02/19
+
+### Gjort idag:
+Lade till inloggningssysstem
+
+### Problem:
+Att visa vem som var inloggad på startsidan
+
+### Nästa gång:
+Börja på profilsidor
+
 ## 21/02/19
 
 ### Gjort idag
