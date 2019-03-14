@@ -1,3 +1,15 @@
+## 14/03/19
+
+### Gjort idag:
+Började på profiler
+
+### Problem:
+Att visa vems sida man var på
+
+### Nästa gång:
+slutprojekt
+
+
 ## 28/02/19
 
 ### Gjort idag:
